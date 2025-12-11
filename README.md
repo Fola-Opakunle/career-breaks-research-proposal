@@ -19,9 +19,8 @@ The project was developed as part of an academic research methods course and inc
 
 ## Files
 
-- `proposal.pdf` – Full academic research proposal  
-- `charts/` – Visuals included in the proposal (optional)  
-- `references/` – Supplemental notes, citations, or annotations (optional)
+- `Folasade opakunle Final Research Proposal.pdf` – Full academic research proposal
+- `Final Proposal Presentation.pdf` – Presentation Slides
 
 ## Methods Summary
 
